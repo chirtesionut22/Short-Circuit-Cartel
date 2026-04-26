@@ -10,6 +10,8 @@ client/dist/
 # Environment variables
 .env
 server/.env
+client/.env
+server/main.js.legacy
 
 # IDE and System files
 .vscode/
